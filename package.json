@@ -1,0 +1,16 @@
+{
+  "name": "notebooklm-mcp-opencode",
+  "version": "1.0.0",
+  "private": true,
+  "description": "notebooklm-mcp 2.0.0 с исправлениями для notebook.google.com и русского интерфейса, для OpenCode и Codex",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "postinstall": "node patch.mjs",
+    "browser": "patchright install chromium",
+    "login": "node login.mjs",
+    "test": "node --test"
+  },
+  "dependencies": { "notebooklm-mcp": "2.0.0" }
+}
